@@ -1,0 +1,4 @@
+# Family data, photos and the password. Never commit these.
+private/
+*.ged
+.DS_Store
